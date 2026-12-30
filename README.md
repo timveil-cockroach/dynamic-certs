@@ -205,18 +205,7 @@ Certificate generation follows this sequence:
   - `YYYY.MM.DD-sha` - Date plus commit SHA for uniqueness
 - **Documentation**: Updates the Docker Hub short description
 
-### Contributing
-
-Contributions welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Make your changes and test locally
-4. Run the build: `mvn clean package`
-5. Test with Docker: `docker build -t test .`
-6. Submit a pull request
-
-#### Development Setup
+### Development Setup
 
 ```bash
 # Clone repository
